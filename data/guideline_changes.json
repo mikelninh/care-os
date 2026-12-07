@@ -1,33 +1,33 @@
 {
   "changes": [
     {
+      "id": "de-nvl",
+      "name": "Nationale VersorgungsLeitlinien",
+      "url": "https://www.leitlinien.de/",
+      "previous": "c2a53c14f25c5c2ffda91a8e9c71c56a3901e4a6c471e86d9a63954d2b73db48",
+      "current": "39ce3e4e1f33cfde08a7685ab64af7935cfee886e1a98e21aa2f3ff6bd73562f"
+    },
+    {
       "id": "kdigo-ckd",
       "name": "KDIGO CKD Evaluation and Management",
       "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-      "previous": "1f8c165d71535f345bfc4f468f36ea4cbf7f9087f9b8328eaf023b0e77db9eb3",
-      "current": "816d3e3602fe76cbd59499ad84f100296bb7ce3d40d6c68ac580d0e82af68d2e"
-    },
-    {
-      "id": "nice-ng203",
-      "name": "NICE CKD NG203",
-      "url": "https://www.nice.org.uk/guidance/ng203",
-      "previous": "19b0f93627e3d70031169f29eb65e4a1afcfc271fbbf192b5a187c3313b64fb3",
-      "current": "b8008ab1dabd8e482d74ebc72b458966eb9d3f19c3bea4bcfd5fe383a8cca8fb"
+      "previous": "816d3e3602fe76cbd59499ad84f100296bb7ce3d40d6c68ac580d0e82af68d2e",
+      "current": "21417b22f57744b390a41db6ffa4e01926d0e721ac51d891ac1e1bf25a3f8219"
     },
     {
       "id": "who-smart",
       "name": "WHO SMART Guidelines",
       "url": "https://www.who.int/teams/digital-health-and-innovation/smart-guidelines",
-      "previous": "375f5f456fe1d41fc738b4e7759f19ea97e7d6d6f7a7135bf306d6e2e53c2eb2",
-      "current": "9901affd432c6b7c692621c33f865d97bee85e5ba46c43f4fbe7181b0bc7a372"
+      "previous": "9901affd432c6b7c692621c33f865d97bee85e5ba46c43f4fbe7181b0bc7a372",
+      "current": "6474c8cd30e92be2e7662c75f69609808c003083e73ac0df849ef04a7e44146b"
     },
     {
       "id": "de-onkopedia",
       "name": "Onkopedia guidelines",
       "url": "https://www.onkopedia.com/de/onkopedia/guidelines",
-      "previous": "cad92eba3eca2d0cc4f8d3a809b14ba4c4d558d9f49d0dd67bd67985ef6a1431",
-      "current": "1501410d0dbab935cd60ef86c2e7378264513823d873a09d698c0aa8d9e7f0fe"
+      "previous": "1501410d0dbab935cd60ef86c2e7378264513823d873a09d698c0aa8d9e7f0fe",
+      "current": "27ccb8f694a3fdd48e49a1c0c6a24a172b3b34fbdc2e15bd563ff8b3bf361474"
     }
   ],
-  "checked_at": "2026-11-30T16:55:58.786810+00:00"
+  "checked_at": "2026-12-07T16:59:51.382496+00:00"
 }

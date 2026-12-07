@@ -1,46 +1,47 @@
 {
   "de-nvl": {
-    "sha256": "c2a53c14f25c5c2ffda91a8e9c71c56a3901e4a6c471e86d9a63954d2b73db48",
-    "checked_at": "2026-11-30T16:55:24.318851+00:00",
+    "sha256": "39ce3e4e1f33cfde08a7685ab64af7935cfee886e1a98e21aa2f3ff6bd73562f",
+    "checked_at": "2026-12-07T16:59:39.562536+00:00",
     "status_code": 200
   },
   "de-awmf-latest": {
     "sha256": "d50b53a6d3d8d89a96876c3ebf1e505fd02564308cccc1346a3de2374bffb8a9",
-    "checked_at": "2026-11-30T16:55:24.899348+00:00",
+    "checked_at": "2026-12-07T16:59:40.150281+00:00",
     "status_code": 200
   },
   "kdigo-ckd": {
-    "sha256": "816d3e3602fe76cbd59499ad84f100296bb7ce3d40d6c68ac580d0e82af68d2e",
-    "checked_at": "2026-11-30T16:55:25.458301+00:00",
+    "sha256": "21417b22f57744b390a41db6ffa4e01926d0e721ac51d891ac1e1bf25a3f8219",
+    "checked_at": "2026-12-07T16:59:40.728366+00:00",
     "status_code": 200
   },
   "nice-ng203": {
     "sha256": "b8008ab1dabd8e482d74ebc72b458966eb9d3f19c3bea4bcfd5fe383a8cca8fb",
-    "checked_at": "2026-11-30T16:55:26.180924+00:00",
+    "checked_at": "2026-12-07T16:59:44.672751+00:00",
     "status_code": 200
   },
   "who-smart": {
-    "sha256": "9901affd432c6b7c692621c33f865d97bee85e5ba46c43f4fbe7181b0bc7a372",
-    "checked_at": "2026-11-30T16:55:26.394602+00:00",
+    "sha256": "6474c8cd30e92be2e7662c75f69609808c003083e73ac0df849ef04a7e44146b",
+    "checked_at": "2026-12-07T16:59:44.999378+00:00",
     "status_code": 200
   },
   "de-rki-krinko": {
-    "error": "_ssl.c:994: The handshake operation timed out",
-    "checked_at": "2026-11-30T16:55:56.890108+00:00"
+    "sha256": "185af17e981c8e4c83802b45c558ba57fa14fbbf0bb761dd51288f78fdbd3899",
+    "checked_at": "2026-12-07T16:59:49.601399+00:00",
+    "status_code": 200
   },
   "de-onkopedia": {
-    "sha256": "1501410d0dbab935cd60ef86c2e7378264513823d873a09d698c0aa8d9e7f0fe",
-    "checked_at": "2026-11-30T16:55:57.702516+00:00",
+    "sha256": "27ccb8f694a3fdd48e49a1c0c6a24a172b3b34fbdc2e15bd563ff8b3bf361474",
+    "checked_at": "2026-12-07T16:59:50.483275+00:00",
     "status_code": 200
   },
   "de-dgn": {
     "sha256": "a3b2f538ac5a97f242f991e65e7208601de9b251ea0eb5c9eceb631f531ee5c4",
-    "checked_at": "2026-11-30T16:55:58.432935+00:00",
+    "checked_at": "2026-12-07T16:59:51.201189+00:00",
     "status_code": 200
   },
   "hl7-ips": {
     "sha256": "1ee468258fb97d4000cc7aac6b6ff60532ec8595b43e7cfb15cc546294df16cd",
-    "checked_at": "2026-11-30T16:55:58.786174+00:00",
+    "checked_at": "2026-12-07T16:59:51.382017+00:00",
     "status_code": 200
   }
 }
