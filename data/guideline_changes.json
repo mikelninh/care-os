@@ -1,33 +1,26 @@
 {
   "changes": [
     {
-      "id": "de-nvl",
-      "name": "Nationale VersorgungsLeitlinien",
-      "url": "https://www.leitlinien.de/",
-      "previous": "39ce3e4e1f33cfde08a7685ab64af7935cfee886e1a98e21aa2f3ff6bd73562f",
-      "current": "7da11700da92fe49199b35aaf2993454e954d1f45e2dacef3dc4a00509ae3bb4"
-    },
-    {
       "id": "kdigo-ckd",
       "name": "KDIGO CKD Evaluation and Management",
       "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-      "previous": "21417b22f57744b390a41db6ffa4e01926d0e721ac51d891ac1e1bf25a3f8219",
-      "current": "9ba66c0686145808183366534e88a498bd9829a8e7ae80b2f96e501b15905911"
+      "previous": "9ba66c0686145808183366534e88a498bd9829a8e7ae80b2f96e501b15905911",
+      "current": "164d313d316b908b48e1a01fddb6e2888bb9bb04ed61cc683c7b464640486f1f"
     },
     {
       "id": "who-smart",
       "name": "WHO SMART Guidelines",
       "url": "https://www.who.int/teams/digital-health-and-innovation/smart-guidelines",
-      "previous": "6474c8cd30e92be2e7662c75f69609808c003083e73ac0df849ef04a7e44146b",
-      "current": "f7f41dc4bc13a25c0fa48fcd843c464bbd72b5c74286dee957cbfe9f7b537b1b"
+      "previous": "f7f41dc4bc13a25c0fa48fcd843c464bbd72b5c74286dee957cbfe9f7b537b1b",
+      "current": "3873e3653c212387af15272318d1a9bb51d439b5ec3815b7bc903ce676b6f7fa"
     },
     {
       "id": "de-onkopedia",
       "name": "Onkopedia guidelines",
       "url": "https://www.onkopedia.com/de/onkopedia/guidelines",
-      "previous": "27ccb8f694a3fdd48e49a1c0c6a24a172b3b34fbdc2e15bd563ff8b3bf361474",
-      "current": "6915e92acc1157a1e53753fad68884c9f7cc794fa0a4fe4a0e03f972926b58b4"
+      "previous": "6915e92acc1157a1e53753fad68884c9f7cc794fa0a4fe4a0e03f972926b58b4",
+      "current": "9d351046424ca22a44b42311c56f2a42af08d4808cc6d039e45926a12bbd368c"
     }
   ],
-  "checked_at": "2026-12-14T22:39:19.359119+00:00"
+  "checked_at": "2026-12-21T12:59:03.660024+00:00"
 }
