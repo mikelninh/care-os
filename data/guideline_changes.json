@@ -4,23 +4,16 @@
       "id": "kdigo-ckd",
       "name": "KDIGO CKD Evaluation and Management",
       "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
-      "previous": "9ba66c0686145808183366534e88a498bd9829a8e7ae80b2f96e501b15905911",
-      "current": "164d313d316b908b48e1a01fddb6e2888bb9bb04ed61cc683c7b464640486f1f"
+      "previous": "164d313d316b908b48e1a01fddb6e2888bb9bb04ed61cc683c7b464640486f1f",
+      "current": "3d40afc9eeff4c2d918b834f80c56daa07785b86b3e82d01f71734be18ce6878"
     },
     {
       "id": "who-smart",
       "name": "WHO SMART Guidelines",
       "url": "https://www.who.int/teams/digital-health-and-innovation/smart-guidelines",
-      "previous": "f7f41dc4bc13a25c0fa48fcd843c464bbd72b5c74286dee957cbfe9f7b537b1b",
-      "current": "3873e3653c212387af15272318d1a9bb51d439b5ec3815b7bc903ce676b6f7fa"
-    },
-    {
-      "id": "de-onkopedia",
-      "name": "Onkopedia guidelines",
-      "url": "https://www.onkopedia.com/de/onkopedia/guidelines",
-      "previous": "6915e92acc1157a1e53753fad68884c9f7cc794fa0a4fe4a0e03f972926b58b4",
-      "current": "9d351046424ca22a44b42311c56f2a42af08d4808cc6d039e45926a12bbd368c"
+      "previous": "3873e3653c212387af15272318d1a9bb51d439b5ec3815b7bc903ce676b6f7fa",
+      "current": "c0c18a025ea6c215974916161a29b5e335e9a9bcc601a157823e25782c370303"
     }
   ],
-  "checked_at": "2026-12-21T12:59:03.660024+00:00"
+  "checked_at": "2026-12-28T14:17:00.220235+00:00"
 }
